@@ -1,7 +1,7 @@
 # ETL Lab Report
 
-Student ID: ____________________
-Name: ____________________
+Student ID: 67160375
+Name: Sitthiwat Aunmee
 
 ## 1. Data Quality Problems Found
 
